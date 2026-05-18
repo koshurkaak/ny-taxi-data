@@ -458,6 +458,12 @@ def setup_logger(name: str, log_dir: str = "logs"):
     return logger
 EOF
 
+# git lfs pull
+if command -v git-lfs &> /dev/null; then
+    echo "🔄 Pulling large files with Git LFS..."
+    git lfs pull
+fi
+
 echo "✅ Environment setup complete!"
 echo ""
 echo "📚 Next steps:"

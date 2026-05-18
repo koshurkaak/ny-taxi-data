@@ -18,7 +18,7 @@ Comprehensive EDA and analysis of NYC yellow taxi trip records to uncover operat
 This project includes a **Dev Container** for consistent development environment. To use it:
 
 1. **With VS Code**: Install the "Dev Containers" extension and open the workspace in a container
-2. **Manual setup**: `pip install -r requirements.txt`
+2. **Manual setup**: `pip install -r requirements.txt` and `git lfs pull`
 
 The dev container includes Jupyter Lab, data science libraries, and visualization tools pre-configured.
 
